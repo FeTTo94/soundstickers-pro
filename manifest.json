@@ -1,0 +1,95 @@
+{
+  "version": 9,
+  "stickers": [
+    {
+      "accessibility": "Evil cat turning on a chair saying well well well",
+      "emojis": "🐱,😈",
+      "id": "wellwellwell",
+      "name": "Well Well Well",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellwellwell.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellwellwell-tray.png",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellwellwell.webp",
+      "category": "Cats"
+    },
+    {
+      "accessibility": "Orange cat singing yapapa",
+      "emojis": "🐱,🎵",
+      "id": "yapapa",
+      "name": "Yapapa",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/yapapa.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/yapapa-tray.png",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/yapapa.webp",
+      "category": "Cats"
+    },
+    {
+      "accessibility": "Evil cat close up saying well well well",
+      "emojis": "🐱,😈",
+      "id": "wellzoom",
+      "name": "Well Well Well Zoom",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellzoom.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellzoom-tray.png",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellzoom.webp",
+      "category": "Cats"
+    },
+    {
+      "id": "henedi_hareem_la",
+      "name": "هنيدي - حريم لا",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_hareem_la.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_hareem_la.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_hareem_la-tray.png",
+      "emojis": "😂,🙅",
+      "accessibility": "Mohamed Henedi saying hareem la",
+      "category": "Egyptian Films"
+    },
+    {
+      "id": "adel_motawada",
+      "name": "عادل إمام - متعودة دايما",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/adel_motawada.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/adel_motawada.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/adel_motawada-tray.png",
+      "emojis": "😂,🤷",
+      "accessibility": "Adel Imam saying motawada dayman",
+      "category": "Egyptian Films"
+    },
+    {
+      "id": "saad_nahar",
+      "name": "محمد سعد - يا نهار أسود",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/saad_nahar.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/saad_nahar.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/saad_nahar-tray.png",
+      "emojis": "😱,😂",
+      "accessibility": "Mohamed Saad saying ya nahar aswad",
+      "category": "Egyptian Films"
+    },
+    {
+      "id": "helmy_raees",
+      "name": "ظرف طارق - رئيس جمهورية نفسي",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/helmy_raees.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/helmy_raees.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/helmy_raees-tray.png",
+      "emojis": "😎,😂",
+      "accessibility": "Zarf Tarek ana raees gomhoureyet nafsi",
+      "category": "Egyptian Films"
+    },
+    {
+      "id": "basha_fashel",
+      "name": "الباشا تلميذ - يا فاشل",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/basha_fashel.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/basha_fashel.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/basha_fashel-tray.png",
+      "emojis": "😂,👎",
+      "accessibility": "El basha telmeez ya fashel",
+      "category": "Egyptian Films"
+    },
+    {
+      "id": "mekky_gamal",
+      "name": "مكي - هاتلي الحباية من عالجمل",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mekky_gamal.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mekky_gamal.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mekky_gamal-tray.png",
+      "emojis": "😂,🐪",
+      "accessibility": "Ahmed Mekky hatli el habaya men al gamal",
+      "category": "Egyptian Films"
+    }
+  ]
+}
