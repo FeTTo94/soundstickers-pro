@@ -16,6 +16,47 @@
 
 ---
 
+<div align="center">
+
+# ✨🎬 CREATE YOUR OWN STICKER 🎬✨
+## اصنع الاستيكر بتاعك بنفسك — من فيديوهاتك، بصوته، لواتساب على طول
+
+### ⭐ THE #1 FEATURE — easier than WhatsApp itself ⭐
+### ⭐ أهم ميزة في التطبيق — أسهل من واتساب نفسه ⭐
+
+</div>
+
+> ## 🎥➡️🎵➡️💬 Pick a video. Get a sticker **with sound**. Add it to WhatsApp. Done.
+> ## 🎥➡️🎵➡️💬 اختار فيديو. يطلع استيكر **بصوته**. ضيفه لواتساب. خلاص.
+
+**You don't need anyone to make stickers for you — create them yourself, right inside the app.**
+**مش محتاج حد يعملك استيكرات — اعملها بنفسك جوه التطبيق.**
+
+### ⚡ Option 1 — Easy, one tap | السهل، ضغطة واحدة
+- Pick **any video** from your phone — that's it.
+- The app automatically finds the **best / loudest moment** (up to 5 seconds), names it, builds the animated sticker **with its synced sound**, and adds it to WhatsApp **directly**.
+- No trimming, no naming, no assembly, no separate sound file.
+- اختار **أي فيديو** من موبايلك وبس. التطبيق بيختار **أحلى لحظة** لوحده لحد 5 ثواني، ويسمّيه، ويعمله **بصوته**، ويضيفه لواتساب **على طول**. من غير قص ولا تسمية ولا تركيب.
+
+### ✂️ Option 2 — Manual, your exact moment | يدوي، لحظتك بالظبط
+- Pick the video, set **"start at"** and **"end at"** yourself, name your sticker, tap **Create**.
+- The duration is shown clearly — *from X to Y = a Z-second sticker* — and the audio is trimmed to the **exact same window**, so picture and sound stay perfectly in sync.
+- اختار الفيديو، وحدّد **"ابدأ عند"** و**"انتهي عند"** بنفسك، وسمّي الاستيكر، ودوس **Create**. المدة باينة قدامك بوضوح، والصوت بيتقص مع نفس اللحظة بالظبط فالصورة والصوت متزامنين تمامًا.
+
+<div align="center">
+
+### 👉 Open the app → tap the big **✨ Create Your Sticker** card on the home screen (or the **＋ Create** button) → your sticker is in WhatsApp, with sound.
+### 👉 افتح التطبيق → دوس على كارت **✨ Create Your Sticker** الكبير في الصفحة الرئيسية (أو زرار **＋ Create**) → استيكرك بقى في واتساب، بصوته.
+
+**Your creations are yours alone** — they live only on your phone, in **My Stickers**, and only you can delete them.
+**اللي بتعمله بتاعك لوحدك** — عايش على موبايلك بس في **My Stickers**، وإنت بس اللي تقدر تمسحه.
+
+[![Create Your Sticker](https://img.shields.io/badge/✨_CREATE_YOUR_STICKER-From_your_video%2C_with_sound-FF2E88?style=for-the-badge)](https://github.com/FeTTo94/soundstickers-pro/releases/latest)
+
+</div>
+
+---
+
 ## What is SoundStickers Pro? | إيه هو التطبيق؟
 
 **SoundStickers Pro** is an Android app (APK) for WhatsApp **sound stickers**: animated stickers that play their real sound when tapped in chat.
@@ -52,10 +93,12 @@
 
 ## ✨ Features | المميزات
 
-### 🎬 Create stickers from your videos | اصنع استيكر من فيديوهاتك
-- Pick any video from your phone, trim start/end (up to 10 seconds), audio trimmed to the exact same window.
-- Square 512×512 animated sticker with synced sound, saved to **My Stickers** and added to WhatsApp in one tap.
-- اختار أي فيديو، قصّ البداية والنهاية، والصوت بيتقص مع نفس اللحظة بالظبط، ويتضاف لواتساب بضغطة واحدة.
+### ✨🎬 Create Your Sticker — from your videos, with sound | اصنع الاستيكر بتاعك من فيديوهاتك، بصوته
+- **⭐ The headline feature, front and centre on the home screen** — easier than WhatsApp itself.
+- **⚡ Easy one-tap:** pick a video, the app auto-picks the best moment (up to 5 seconds), names it, and adds it to WhatsApp directly.
+- **✂️ Manual:** set start/end and the name yourself, with the duration shown clearly and audio trimmed to the exact same window.
+- Square 512×512 animated sticker with synced sound, saved to **My Stickers** (yours alone, only you can delete them) and added to WhatsApp in one tap.
+- **⭐ الميزة الأساسية، متبرّزة في الصفحة الرئيسية** — أسهل من واتساب نفسه. **⚡ السهل:** اختار فيديو والتطبيق يعمل أحلى لحظة ويضيفها لواتساب على طول. **✂️ اليدوي:** حدّد البداية والنهاية والاسم بنفسك، والصوت بيتقص مع نفس اللحظة بالظبط.
 
 ### 📦 Ready-made sound stickers | استيكرات جاهزة بالصوت
 - Egyptian films (Adel Imam, Henedi, Ahmed Helmy, Mohamed Saad, Mekky…), memes, cats, reactions — **every sticker with sound**, never silent.
