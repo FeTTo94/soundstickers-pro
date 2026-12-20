@@ -1,5 +1,5 @@
 {
-  "version": 10,
+  "version": 11,
   "stickers": [
     {
       "accessibility": "Evil cat turning on a chair saying well well well",
@@ -108,6 +108,150 @@
       "category": "Egyptian Films",
       "keywords": "ahmed mekky hatli el habaya men al gamal camel احمد مكي هاتلي الحباية من عالجمل لا تراجع ولا استسلام",
       "occasions": "Laugh"
+    },
+    {
+      "id": "adel_lan_aqbal",
+      "name": "عادل إمام - لن أقبل",
+      "category": "Egyptian Films",
+      "keywords": "adel imam lan aqbal el zaeem refuse عادل امام لن اقبل الزعيم رفض",
+      "occasions": "Angry Laugh",
+      "emojis": "🙅,😂",
+      "accessibility": "Adel Imam as El Zaeem saying lan aqbal, I will not accept",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/adel_lan_aqbal.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/adel_lan_aqbal.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/adel_lan_aqbal-tray.png"
+    },
+    {
+      "id": "helmy_thankyou",
+      "name": "عسل أسود - ثانك يو فيري ماتش",
+      "category": "Egyptian Films",
+      "keywords": "helmy asal aswad thank you very much emy حلمي عسل اسود ثانك يو فيري ماتش شكرا",
+      "occasions": "Laugh Work",
+      "emojis": "🙏,😂",
+      "accessibility": "Asal Aswad scene saying thank you very much",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/helmy_thankyou.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/helmy_thankyou.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/helmy_thankyou-tray.png"
+    },
+    {
+      "id": "karim_salam",
+      "name": "حرامية في تايلاند - على الدنيا السلنكاتيه",
+      "category": "Egyptian Films",
+      "keywords": "karim abdel aziz harameya thailand ala el donia el salankateya كريم عبد العزيز حرامية في تايلاند على الدنيا السلنكاتيه السلام",
+      "occasions": "Laugh",
+      "emojis": "😂,🤷",
+      "accessibility": "Harameya fi Thailand saying ala el donia el salankateya",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/karim_salam.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/karim_salam.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/karim_salam-tray.png"
+    },
+    {
+      "id": "mekky_tazyeet",
+      "name": "مكي - إنت محتاج تظييط",
+      "category": "Egyptian Films",
+      "keywords": "mekky teer enta enta mehtag tazyeet money مكي طير انت انت مش محتاج فلوس انت محتاج تظييط",
+      "occasions": "Laugh Work",
+      "emojis": "😂,💸",
+      "accessibility": "Ahmed Mekky in Teer Enta saying you do not need money, you need tazyeet",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mekky_tazyeet.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mekky_tazyeet.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mekky_tazyeet-tray.png"
+    },
+    {
+      "id": "saad_yaamhag",
+      "name": "محمد سعد - يلا يا عم الحاج",
+      "category": "Egyptian Films",
+      "keywords": "mohamed saad el limby yalla ya am el hag labkha محمد سعد اللمبي يلا يا عم الحاج احنا ناقصين لبخة في الكلام",
+      "occasions": "Laugh Angry",
+      "emojis": "😂,🙄",
+      "accessibility": "Mohamed Saad as El Limby saying yalla ya am el hag, ehna naqseen labkha fel kalam",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/saad_yaamhag.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/saad_yaamhag.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/saad_yaamhag-tray.png"
+    },
+    {
+      "id": "henedi_mabakhtesh",
+      "name": "هنيدي - أنا ما بقتش أخاف زي الأول",
+      "category": "Egyptian Films",
+      "keywords": "henedi fool el seen ana ma baqtesh akhaf zay el awal brave هنيدي فول الصين العظيم انا ما بقتش اخاف زي الاول شجاعة",
+      "occasions": "Laugh",
+      "emojis": "😂,💪",
+      "accessibility": "Mohamed Henedi in Fool El Seen El Azeem saying ana ma baqtesh akhaf zay el awal",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_mabakhtesh.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_mabakhtesh.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_mabakhtesh-tray.png"
+    },
+    {
+      "id": "vibing_cat",
+      "name": "Vibing Cat",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/vibing_cat.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/vibing_cat.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/vibing_cat-tray.png",
+      "emojis": "🐱,🎵",
+      "accessibility": "White vibing cat bobbing its head to Ievan Polkka music",
+      "category": "Cats",
+      "keywords": "vibing cat cat jam head bobbing music ievan polkka قط بيرقص قط بيهز راسه مزيكا فايبنج",
+      "occasions": "Laugh Love"
+    },
+    {
+      "id": "chipi_cat",
+      "name": "Chipi Chipi Chapa Chapa Cat",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/chipi_cat.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/chipi_cat.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/chipi_cat-tray.png",
+      "emojis": "🐱,💃",
+      "accessibility": "Cat dancing to chipi chipi chapa chapa song",
+      "category": "Cats",
+      "keywords": "chipi chipi chapa chapa dubi dubi daba daba dancing cat تشيبي تشيبي تشابا تشابا قط بيرقص اغنية قط",
+      "occasions": "Laugh Love"
+    },
+    {
+      "id": "oiia_cat",
+      "name": "OIIA OIIA Spinning Cat",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/oiia_cat.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/oiia_cat.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/oiia_cat-tray.png",
+      "emojis": "🐱,🌀",
+      "accessibility": "Tabby cat spinning fast while oiia oiia chant plays",
+      "category": "Cats",
+      "keywords": "oiia oiia spinning cat meme اويا اويا قط بيلف قط دوار ميم",
+      "occasions": "Laugh"
+    },
+    {
+      "id": "henedi_eskot_baqa",
+      "name": "هنيدي - اسكت بقى يخرب بيتك",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_eskot_baqa.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_eskot_baqa.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_eskot_baqa-tray.png",
+      "emojis": "😡,🤬",
+      "accessibility": "Mohamed Henedi angrily shouting eskot baqa yekhreb beitak",
+      "category": "Reactions",
+      "keywords": "henedi eskot baqa yekhreb beitak shut up angry mad فول الصين العظيم هنيدي اسكت بقى يخرب بيتك غضب عصبي زهقت",
+      "occasions": "Angry Laugh"
+    },
+    {
+      "id": "mahmoud_stamony",
+      "name": "محمود عبد العزيز - بحبك يا ستاموني",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mahmoud_stamony.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mahmoud_stamony.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mahmoud_stamony-tray.png",
+      "emojis": "😍,❤️",
+      "accessibility": "Mahmoud Abdel Aziz singing bahebak ya stamony mahma el nas lamony",
+      "category": "Reactions",
+      "keywords": "mahmoud abdel aziz bahebak ya stamony i love you el keif محمود عبد العزيز بحبك يا ستاموني مهما الناس لاموني الكيف حب عشق",
+      "occasions": "Love Laugh"
+    },
+    {
+      "id": "henedi_shoghl_karama",
+      "name": "هنيدي - ما عنديش شغل بس عندي كرامة",
+      "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_shoghl_karama.webp",
+      "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_shoghl_karama.opus",
+      "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_shoghl_karama-tray.png",
+      "emojis": "💼,😤",
+      "accessibility": "Mohamed Henedi saying I have no job but I have dignity",
+      "category": "Reactions",
+      "keywords": "henedi ma andish shoghl bas andi karama no job dignity work unemployed هنيدي ما عنديش شغل بس عندي كرامة وظيفة عمل بطالة",
+      "occasions": "Work Laugh"
     }
   ]
 }
