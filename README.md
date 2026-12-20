@@ -81,8 +81,14 @@
 - Egyptian films (Adel Imam, Henedi, Ahmed Helmy, Mohamed Saad, Mekky…), memes, cats, reactions — **every sticker with sound**, never silent.
 
 ### 🗂 Categories & occasions
-- Browse by category: **Egyptian Films · Memes · Cats · Reactions**.
+- Browse by category: **Egyptian Films · Series · English Films · Memes · Cats · Reactions · Situations · Tragedy**.
 - Or by occasion: **Laugh 😂 · Angry 😡 · Love ❤️ · Work 💼**.
+
+
+### ⚡ Fast with 603 stickers (v24)
+- The grid loads **one page at a time** as you scroll — it never builds all 603 cards at once.
+- Cards show small cached **thumbnails**; the full animated sticker and its sound load only when you tap, play, or add a sticker.
+- **Indexed search** over names, lines, categories and occasions stays instant while you type.
 
 ### 🔍 Search by the spoken line
 - Search names, categories, or the famous line itself (try `well well well`).
