@@ -1,0 +1,17 @@
+name: Unpack stickers
+on: {push: {paths: ['stickers-part-*']}, workflow_dispatch: {}}
+permissions: {contents: write}
+jobs:
+  unpack:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          cat stickers-part-* > stickers-new.zip
+          unzip -o stickers-new.zip
+          rm stickers-part-* stickers-new.zip
+          git config user.name github-actions
+          git config user.email actions@github.com
+          git add -A
+          git commit -m "Add 389 new sound stickers" || exit 0
+          git push
