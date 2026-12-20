@@ -1,5 +1,5 @@
 {
-  "version": 9,
+  "version": 10,
   "stickers": [
     {
       "accessibility": "Evil cat turning on a chair saying well well well",
@@ -9,7 +9,9 @@
       "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellwellwell.opus",
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellwellwell-tray.png",
       "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellwellwell.webp",
-      "category": "Cats"
+      "category": "Cats",
+      "keywords": "well well well villain cat evil laugh ويل ويل ويل قط شرير ضحكة",
+      "occasions": "Laugh"
     },
     {
       "accessibility": "Orange cat singing yapapa",
@@ -19,7 +21,9 @@
       "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/yapapa.opus",
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/yapapa-tray.png",
       "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/yapapa.webp",
-      "category": "Cats"
+      "category": "Cats",
+      "keywords": "yapapa cat singing يا بابا قط بيغني",
+      "occasions": "Laugh Love"
     },
     {
       "accessibility": "Evil cat close up saying well well well",
@@ -29,7 +33,9 @@
       "opus": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellzoom.opus",
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellzoom-tray.png",
       "webp": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/wellzoom.webp",
-      "category": "Cats"
+      "category": "Cats",
+      "keywords": "well well well zoom evil cat ويل ويل ويل قط شرير",
+      "occasions": "Laugh"
     },
     {
       "id": "henedi_hareem_la",
@@ -39,7 +45,9 @@
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/henedi_hareem_la-tray.png",
       "emojis": "😂,🙅",
       "accessibility": "Mohamed Henedi saying hareem la",
-      "category": "Egyptian Films"
+      "category": "Egyptian Films",
+      "keywords": "henedi hareem la no women هنيدي حريم لا",
+      "occasions": "Laugh Angry"
     },
     {
       "id": "adel_motawada",
@@ -49,7 +57,9 @@
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/adel_motawada-tray.png",
       "emojis": "😂,🤷",
       "accessibility": "Adel Imam saying motawada dayman",
-      "category": "Egyptian Films"
+      "category": "Egyptian Films",
+      "keywords": "adel imam motawada dayman always used to it عادل امام متعودة دايما",
+      "occasions": "Laugh Work"
     },
     {
       "id": "saad_nahar",
@@ -59,7 +69,9 @@
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/saad_nahar-tray.png",
       "emojis": "😱,😂",
       "accessibility": "Mohamed Saad saying ya nahar aswad",
-      "category": "Egyptian Films"
+      "category": "Egyptian Films",
+      "keywords": "mohamed saad ya nahar aswad black day محمد سعد يا نهار اسود",
+      "occasions": "Laugh Angry"
     },
     {
       "id": "helmy_raees",
@@ -69,7 +81,9 @@
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/helmy_raees-tray.png",
       "emojis": "😎,😂",
       "accessibility": "Zarf Tarek ana raees gomhoureyet nafsi",
-      "category": "Egyptian Films"
+      "category": "Egyptian Films",
+      "keywords": "ahmed helmy zarf tarek raees gomhoureyet nafsi president of myself احمد حلمي ظرف طارق رئيس جمهورية نفسي",
+      "occasions": "Laugh Work Love"
     },
     {
       "id": "basha_fashel",
@@ -79,7 +93,9 @@
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/basha_fashel-tray.png",
       "emojis": "😂,👎",
       "accessibility": "El basha telmeez ya fashel",
-      "category": "Egyptian Films"
+      "category": "Egyptian Films",
+      "keywords": "karim abdel aziz el basha telmeez ya fashel loser كريم عبد العزيز الباشا تلميذ يا فاشل",
+      "occasions": "Laugh Angry Work"
     },
     {
       "id": "mekky_gamal",
@@ -89,7 +105,9 @@
       "tray": "https://raw.githubusercontent.com/FeTTo94/soundstickers-pro/main/stickers/mekky_gamal-tray.png",
       "emojis": "😂,🐪",
       "accessibility": "Ahmed Mekky hatli el habaya men al gamal",
-      "category": "Egyptian Films"
+      "category": "Egyptian Films",
+      "keywords": "ahmed mekky hatli el habaya men al gamal camel احمد مكي هاتلي الحباية من عالجمل لا تراجع ولا استسلام",
+      "occasions": "Laugh"
     }
   ]
 }
